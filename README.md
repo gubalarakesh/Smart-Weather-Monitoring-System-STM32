@@ -17,8 +17,6 @@ The Smart Weather Monitoring System is an embedded IoT project developed using t
 - startup/ : Startup files
 - RTE/ : Runtime Environment
 
-## Note
-The implementation file `i2c.c` is currently unavailable and is therefore not included.
 
 ## Author
-Tenepally Prem Sai
+Gubala Rakesh
