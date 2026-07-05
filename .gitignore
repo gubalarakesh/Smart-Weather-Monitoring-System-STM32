@@ -1,0 +1,13 @@
+Objects/
+Listings/
+DebugConfig/
+*.o
+*.d
+*.crf
+*.map
+*.lst
+*.axf
+*.iex
+*.lnp
+*.htm
+*.bak
